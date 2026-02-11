@@ -1,0 +1,163 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-02-09T23:36:37.011Z",
+    "end": "2026-02-09T23:37:14.706Z",
+    "duration": 37695,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "5a85e2a3-a06b-4fe4-8426-29c2cf15ce11",
+      "title": "",
+      "fullFile": "cypress\\e2e\\amazon.cy.js",
+      "file": "cypress\\e2e\\amazon.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "cc9a3a76-4567-4f93-a44e-c46987f9898e",
+          "title": "Fresho Login – Data Driven",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": " Wrong username + Wrong password → error",
+              "fullTitle": "Fresho Login – Data Driven  Wrong username + Wrong password → error",
+              "timedOut": null,
+              "duration": 11472,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "f158261d-26a3-4755-a16a-cecbea3a2b96",
+              "parentUUID": "cc9a3a76-4567-4f93-a44e-c46987f9898e",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": " Wrong username + Correct password → error",
+              "fullTitle": "Fresho Login – Data Driven  Wrong username + Correct password → error",
+              "timedOut": null,
+              "duration": 4989,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "423cf7d6-dd5c-4d83-9539-0e0b2989b5b2",
+              "parentUUID": "cc9a3a76-4567-4f93-a44e-c46987f9898e",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": " Correct username + Wrong password → error",
+              "fullTitle": "Fresho Login – Data Driven  Correct username + Wrong password → error",
+              "timedOut": null,
+              "duration": 6278,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "68d0a6bd-f67b-4a35-b215-fe1f9c674bf7",
+              "parentUUID": "cc9a3a76-4567-4f93-a44e-c46987f9898e",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": " Correct username + Correct password → dashboard",
+              "fullTitle": "Fresho Login – Data Driven  Correct username + Correct password → dashboard",
+              "timedOut": null,
+              "duration": 6257,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "d9b0ae50-c306-4b4f-a1ec-3e4be442af37",
+              "parentUUID": "cc9a3a76-4567-4f93-a44e-c46987f9898e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "f158261d-26a3-4755-a16a-cecbea3a2b96",
+            "423cf7d6-dd5c-4d83-9539-0e0b2989b5b2",
+            "68d0a6bd-f67b-4a35-b215-fe1f9c674bf7",
+            "d9b0ae50-c306-4b4f-a1ec-3e4be442af37"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 28996,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": false
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/json",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "code": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

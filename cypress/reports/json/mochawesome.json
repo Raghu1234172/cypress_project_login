@@ -1,0 +1,179 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 0,
+    "pending": 0,
+    "failures": 4,
+    "start": "2026-02-10T00:21:06.757Z",
+    "end": "2026-02-10T00:21:29.152Z",
+    "duration": 22395,
+    "testsRegistered": 4,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "5291c3cf-c60d-4c46-953c-5d3b0a32a479",
+      "title": "",
+      "fullFile": "cypress\\e2e\\amazon.cy.js",
+      "file": "cypress\\e2e\\amazon.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "cc69d84c-5040-43e0-842c-d1a9c2ea12b1",
+          "title": "Login UI + API Validation",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "❌ Wrong username + Wrong password",
+              "fullTitle": "Login UI + API Validation ❌ Wrong username + Wrong password",
+              "timedOut": null,
+              "duration": 7930,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {
+                "message": "AssertionError: expected 302 to equal 401",
+                "estack": "AssertionError: expected 302 to equal 401\n    at Context.eval (webpack://cypress/./cypress/e2e/amazon.cy.js:23:41)\n    at getRet (https://app.fresho.com/__cypress/runner/cypress_runner.js:122807:20)\n    at tryCatcher (https://app.fresho.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://app.fresho.com/__cypress/runner/cypress_runner.js:4285:29)\n    at Context.thenFn (https://app.fresho.com/__cypress/runner/cypress_runner.js:122818:66)\n    at Context.then (https://app.fresho.com/__cypress/runner/cypress_runner.js:123069:21)",
+                "diff": "- 302\n+ 401\n"
+              },
+              "uuid": "3bb45ce8-4909-4e92-a45b-9288ed1b76f6",
+              "parentUUID": "cc69d84c-5040-43e0-842c-d1a9c2ea12b1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "❌ Wrong username + Correct password",
+              "fullTitle": "Login UI + API Validation ❌ Wrong username + Correct password",
+              "timedOut": null,
+              "duration": 2859,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {
+                "message": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type",
+                "estack": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type\n    at Context.type (https://app.fresho.com/__cypress/runner/cypress_runner.js:117535:68)\n    at wrapped (https://app.fresho.com/__cypress/runner/cypress_runner.js:146327:19)\nFrom Your Spec Code:\n    at Login.enterPassword (webpack://cypress/./cypress/page/login.js:12:7)\n    at Login.login (webpack://cypress/./cypress/page/login.js:21:9)\n    at Context.eval (webpack://cypress/./cypress/e2e/amazon.cy.js:34:7)",
+                "diff": null
+              },
+              "uuid": "3bc8d5f3-3c40-4169-b938-74e0f307f3a5",
+              "parentUUID": "cc69d84c-5040-43e0-842c-d1a9c2ea12b1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "❌ Correct username + Wrong password",
+              "fullTitle": "Login UI + API Validation ❌ Correct username + Wrong password",
+              "timedOut": null,
+              "duration": 930,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {
+                "message": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type",
+                "estack": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type\n    at Context.type (https://app.fresho.com/__cypress/runner/cypress_runner.js:117535:68)\n    at wrapped (https://app.fresho.com/__cypress/runner/cypress_runner.js:146327:19)\nFrom Your Spec Code:\n    at Login.enterEmail (webpack://cypress/./cypress/page/login.js:6:7)\n    at Login.login (webpack://cypress/./cypress/page/login.js:20:9)\n    at Context.eval (webpack://cypress/./cypress/e2e/amazon.cy.js:54:7)",
+                "diff": null
+              },
+              "uuid": "36e07b27-3471-47c9-b7df-a0401e8968f0",
+              "parentUUID": "cc69d84c-5040-43e0-842c-d1a9c2ea12b1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "✅ Correct username + Correct password",
+              "fullTitle": "Login UI + API Validation ✅ Correct username + Correct password",
+              "timedOut": null,
+              "duration": 1790,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {
+                "message": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type",
+                "estack": "CypressError: `cy.type()` can only accept a string or number. You passed in: `undefined`\n\nhttps://on.cypress.io/type\n    at Context.type (https://app.fresho.com/__cypress/runner/cypress_runner.js:117535:68)\n    at wrapped (https://app.fresho.com/__cypress/runner/cypress_runner.js:146327:19)\nFrom Your Spec Code:\n    at Login.enterEmail (webpack://cypress/./cypress/page/login.js:6:7)\n    at Login.login (webpack://cypress/./cypress/page/login.js:20:9)\n    at Context.eval (webpack://cypress/./cypress/e2e/amazon.cy.js:74:7)",
+                "diff": null
+              },
+              "uuid": "3870bac1-58d3-4161-b0bc-aa12183ccfe2",
+              "parentUUID": "cc69d84c-5040-43e0-842c-d1a9c2ea12b1",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "3bb45ce8-4909-4e92-a45b-9288ed1b76f6",
+            "3bc8d5f3-3c40-4169-b938-74e0f307f3a5",
+            "36e07b27-3471-47c9-b7df-a0401e8968f0",
+            "3870bac1-58d3-4161-b0bc-aa12183ccfe2"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 13509,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": false
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/json",
+        "overwrite": true,
+        "html": false,
+        "json": true,
+        "code": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

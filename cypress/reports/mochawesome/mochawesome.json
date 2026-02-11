@@ -1,0 +1,169 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-02-09T19:23:19.800Z",
+    "end": "2026-02-09T19:23:38.964Z",
+    "duration": 19164,
+    "testsRegistered": 4,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 3,
+    "hasSkipped": true
+  },
+  "results": [
+    {
+      "uuid": "ac95235e-76d6-4900-8746-62014255d836",
+      "title": "",
+      "fullFile": "cypress\\e2e\\amazon_test.cy.js",
+      "file": "cypress\\e2e\\amazon_test.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "97a385cf-1273-4ea2-8870-ce51e83e5b1b",
+          "title": "_ground Data Driven Amazon Login",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Valid username + Wrong password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Valid username + Wrong password → error message",
+              "timedOut": null,
+              "duration": 4786,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {
+                "message": "ReferenceError: The following error originated from your application code, not from Cypress.\n\n  > $ is not defined\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `_ground Data Driven Amazon ...`",
+                "estack": "ReferenceError: The following error originated from your application code, not from Cypress.\n\n  > $ is not defined\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `_ground Data Driven Amazon ...`\n    at <unknown> (https://market99.com/account/login?return_url=%2Faccount:123:4)\n    at <unknown> (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:165404)\n    at t (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:64)\n    at Array.map (<anonymous>)\n    at <unknown> (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:3076)\n    at I (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:2650)\n    at G (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:4381)\n    at new gokwikCheckoutApp.target (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:171158)\n    at <unknown> (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:171115)\n    at <unknown> (https://pdp.gokwik.co/build/gokwik.js?build=0.1.0:1:171282)",
+                "diff": null
+              },
+              "uuid": "d3487f7e-b97e-4681-ad9b-f892dca7044d",
+              "parentUUID": "97a385cf-1273-4ea2-8870-ce51e83e5b1b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Wrong username + Valid password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Wrong username + Valid password → error message",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "ca8d50d3-bdac-404b-9d0f-0eef1207d06d",
+              "parentUUID": "97a385cf-1273-4ea2-8870-ce51e83e5b1b",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "Wrong username + Wrong password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Wrong username + Wrong password → error message",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "b8385e9a-3e8e-4577-b7b1-c353af90eb24",
+              "parentUUID": "97a385cf-1273-4ea2-8870-ce51e83e5b1b",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "Valid username + Valid password → move to dashboard",
+              "fullTitle": "_ground Data Driven Amazon Login Valid username + Valid password → move to dashboard",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "3a5a1123-ee4f-4e8d-aec5-d1ed9e92a581",
+              "parentUUID": "97a385cf-1273-4ea2-8870-ce51e83e5b1b",
+              "isHook": false,
+              "skipped": true
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "d3487f7e-b97e-4681-ad9b-f892dca7044d"
+          ],
+          "pending": [],
+          "skipped": [
+            "ca8d50d3-bdac-404b-9d0f-0eef1207d06d",
+            "b8385e9a-3e8e-4577-b7b1-c353af90eb24",
+            "3a5a1123-ee4f-4e8d-aec5-d1ed9e92a581"
+          ],
+          "duration": 4786,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": false
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": true,
+        "html": false,
+        "json": true,
+        "embeddedScreenshots": true,
+        "code": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

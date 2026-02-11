@@ -1,0 +1,20 @@
+{
+  "cases": {
+    "wrongUser_wrongPass": {
+      "username": "lockie1216@gmail.com",
+      "password": "wrongPass123"
+    },
+    "wrongUser_correctPass": {
+      "username": "wronguser@gmail.com",
+      "password": "L8341246431@a"
+    },
+    "correctUser_wrongPass": {
+      "username": "lockie1216@gmail.com",
+      "password": "wrongPass123"
+    },
+    "correctUser_correctPass": {
+      "username": "lockie1216@gmail.com",
+      "password": "L8341246431@a"
+    }
+  }
+}

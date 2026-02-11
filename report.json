@@ -1,0 +1,164 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2026-02-09T07:05:05.947Z",
+    "end": "2026-02-09T07:05:54.243Z",
+    "duration": 48296
+  },
+  "results": [
+    {
+      "uuid": "4684f334-93fe-476b-a172-88585c2eac90",
+      "title": "",
+      "fullFile": "cypress\\e2e\\amazon_test.cy.js",
+      "file": "cypress\\e2e\\amazon_test.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c0d1611f-fe69-4e96-82cf-cfd48dc7e1f9",
+          "title": "_ground Data Driven Amazon Login",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Valid username + Wrong password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Valid username + Wrong password → error message",
+              "timedOut": null,
+              "duration": 8801,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "4b24ca33-dbcc-4e36-8d0a-87e6d997c25c",
+              "parentUUID": "c0d1611f-fe69-4e96-82cf-cfd48dc7e1f9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Wrong username + Valid password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Wrong username + Valid password → error message",
+              "timedOut": null,
+              "duration": 7315,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "7e7d2a1d-5cf4-434f-8a9c-25908f48a92f",
+              "parentUUID": "c0d1611f-fe69-4e96-82cf-cfd48dc7e1f9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Wrong username + Wrong password → error message",
+              "fullTitle": "_ground Data Driven Amazon Login Wrong username + Wrong password → error message",
+              "timedOut": null,
+              "duration": 6161,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "6fc4e7b7-50b5-48ba-a886-4f6208dd34cb",
+              "parentUUID": "c0d1611f-fe69-4e96-82cf-cfd48dc7e1f9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Valid username + Valid password → move to dashboard",
+              "fullTitle": "_ground Data Driven Amazon Login Valid username + Valid password → move to dashboard",
+              "timedOut": null,
+              "duration": 12686,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "",
+              "err": {},
+              "uuid": "5e0bbf88-ef62-466c-87f1-00783219e5d1",
+              "parentUUID": "c0d1611f-fe69-4e96-82cf-cfd48dc7e1f9",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4b24ca33-dbcc-4e36-8d0a-87e6d997c25c",
+            "7e7d2a1d-5cf4-434f-8a9c-25908f48a92f",
+            "6fc4e7b7-50b5-48ba-a886-4f6208dd34cb",
+            "5e0bbf88-ef62-466c-87f1-00783219e5d1"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 34963,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": false
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": true,
+        "html": false,
+        "json": true,
+        "embeddedScreenshots": true,
+        "code": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

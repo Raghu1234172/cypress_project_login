@@ -1,0 +1,29 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "Cypress Automation with POM, Data Driven and Mochawesome Reports",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "cypress run",
+    "merge-report": "mochawesome-merge cypress/reports/json/*.json > cypress/reports/report.json",
+    "html-report": "marge cypress/reports/report.json -o cypress/reports/html --reportFilename index --overwrite --code false",
+    "test:report": "cypress run && mochawesome-merge cypress/reports/json/*.json > cypress/reports/report.json && marge cypress/reports/report.json -o cypress/reports/html --reportFilename index --enableCode false"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "pom",
+    "mochawesome",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.10.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2"
+  }
+}
